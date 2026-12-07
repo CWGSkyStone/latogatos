@@ -1,0 +1,5 @@
+@import 'bootstrap';
+
+.nav-link.active { font-weight: 700; text-decoration: underline; }
+:focus-visible { outline: 3px solid #073e79 !important; outline-offset: 2px; }
+.table-responsive table { min-width: 36rem; }

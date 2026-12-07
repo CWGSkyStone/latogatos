@@ -1,0 +1,10 @@
+<header>
+  <nav class="nav justify-content-center" aria-label="Fő navigáció">
+    <a class="nav-link" routerLink="/home" routerLinkActive="active" ariaCurrentWhenActive="page">Főoldal</a>
+    <a class="nav-link" routerLink="/cities" routerLinkActive="active" ariaCurrentWhenActive="page">Települések</a>
+    <a class="nav-link" routerLink="/about" routerLinkActive="active" ariaCurrentWhenActive="page">Névjegy</a>
+  </nav>
+</header>
+<main #content class="container py-4" tabindex="-1">
+  <router-outlet (activate)="content.focus()"></router-outlet>
+</main>

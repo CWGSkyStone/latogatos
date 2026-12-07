@@ -1,0 +1,27 @@
+<section>
+  <h1 id="cities-heading">Települések</h1>
+  <div class="table-responsive" role="region" aria-labelledby="cities-heading" tabindex="0">
+    <table class="table table-striped">
+      <thead>
+        <tr>
+          <th scope="col">Név</th>
+          <th scope="col">Vármegye</th>
+          <th scope="col">Terület (km²)</th>
+          <th scope="col">Népesség (fő)</th>
+          <th scope="col">Népsűrűség (fő/km²)</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (city of cities; track city.name) {
+          <tr>
+            <th scope="row">{{ city.name }}</th>
+            <td>{{ city.county }}</td>
+            <td>{{ city.area }}</td>
+            <td>{{ city.population }}</td>
+            <td>{{ city.density }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
